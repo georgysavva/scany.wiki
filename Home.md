@@ -1,4 +1,4 @@
-* [Supported Go versions](./Supported Go versions.md)
-* [Tests](./Tests.md)
-* [Code quality](./Code quality.md)
-* [Roadmap](./Roadmap.md)
+* [Supported Go versions](https://github.com/georgysavva/scany/wiki/Supported-Go-versions)
+* [Tests](https://github.com/georgysavva/scany/wiki/Tests)
+* [Code quality](https://github.com/georgysavva/scany/wiki/Code-quality)
+* [Roadmap](https://github.com/georgysavva/scany/wiki/Roadmap)
