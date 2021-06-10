@@ -1,0 +1,1 @@
+scany supports Go 1.13 and higher.
